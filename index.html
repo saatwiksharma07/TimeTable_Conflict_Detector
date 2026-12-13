@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIME TABLE — Automated Timetable Conflict Detector</title>
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <div class="desk" id="desk">
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <!-- ======== Closed register ======== -->
+    <div class="register" id="register" role="button" tabindex="0" aria-expanded="false" aria-label="Open the TIME TABLE register">
+      <div class="book-wrap">
+        <div class="book-shadow" aria-hidden="true"></div>
+
+        <div class="book" id="book">
+          <div class="page-block" aria-hidden="true"></div>
+          <div class="cover cover-back" aria-hidden="true"></div>
+
+          <!-- Front cover — flips open around its spine edge -->
+          <div class="cover cover-front">
+            <div class="spine-bands" aria-hidden="true"></div>
+
+            <div class="cover-face">
+              <span class="ornament tl" aria-hidden="true"></span>
+              <span class="ornament tr" aria-hidden="true"></span>
+              <span class="ornament bl" aria-hidden="true"></span>
+              <span class="ornament br" aria-hidden="true"></span>
+
+              <div class="label">
+                <p class="cover-eyebrow">Automated Timetable Conflict Detector</p>
+                <h1 class="title">TIME<br>TABLE</h1>
+                <hr class="rule" aria-hidden="true">
+                <p class="subtitle">Class Scheduling &amp; Conflict Detection</p>
+              </div>
+            </div>
+
+            <div class="edge" aria-hidden="true"></div>
+            <div class="spine-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <span class="hint" id="hint">Click to open the register</span>
+    </div>
+
+    <!-- ======== Open register (full spread) ======== -->
+    <div class="open-book" id="openBook" role="dialog" aria-modal="true" aria-label="TIME TABLE register">
+      <button class="close-btn" id="closeBtn" aria-label="Close register">&#215;</button>
+      <span class="open-ribbon" aria-hidden="true"></span>
+
+      <div class="open-spread">
+        <section class="open-page open-page-left">
+          <p class="eyebrow">Automated Timetable Conflict Detector</p>
+          <h2>TIME TABLE</h2>
+          <p class="tagline">Build clash-free class schedules.</p>
+          <p class="description">
+            TIME TABLE is an automated timetable management tool. Assign teachers, classrooms, courses
+            and time slots, and the system checks every entry for overlapping schedules — flagging
+            conflicts before your timetable is finalized.
+          </p>
+          <p class="description">
+            No more double-booked teachers or rooms. Every conflict is caught early, so your weekly
+            timetable stays clean and ready to publish.
+          </p>
+        </section>
+
+        <section class="open-page open-page-right">
+          <h3>What you can do</h3>
+          <ul class="features">
+            <li><span class="chip">T</span><span>Add and manage teachers and courses</span></li>
+            <li><span class="chip">R</span><span>Assign classrooms and time slots</span></li>
+            <li><span class="chip">C</span><span>Detect timetable conflicts automatically</span></li>
+            <li><span class="chip">W</span><span>View weekly timetables and conflict reports</span></li>
+          </ul>
+
+          <div class="auth-actions">
+            <a href="login.html" class="btn btn-primary">Log In</a>
+            <a href="signup.html" class="btn btn-outline">Sign Up</a>
+          </div>
+
+          <p class="footer-note">Timetable Conflict Detector &middot; HTML &middot; Core Java &middot; JDBC &middot; MySQL</p>
+        </section>
+      </div>
+    </div>
+
+    <p class="desk-footer" aria-hidden="true">TIME TABLE &middot; Open register to begin</p>
+  </div>
+
+  <script src="js/api-config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
