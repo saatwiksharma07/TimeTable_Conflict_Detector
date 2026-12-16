@@ -1,5 +1,5 @@
 # TIME TABLE — Automated Timetable Conflict Detector
-
+HI
 A complete timetable workspace with a burgundy-and-gold ledger design. It manages
 teachers, classrooms, courses, the bell schedule and the weekly timetable, then
 detects **teacher clashes**, **room clashes** and **class-section clashes** as soon
