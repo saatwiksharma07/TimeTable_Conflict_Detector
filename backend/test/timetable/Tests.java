@@ -94,7 +94,7 @@ public final class Tests {
     private static void noFalsePositives() {
         Models.Workspace workspace = sampleWorkspace();
         /* Same teacher, same room and same class in the next period is legal. */
-        workspace.entries.add(entry("e9", 0, 1, "CS-A", "t1", "t2", "r1", "c1"));
+        workspace.entries.add(entry("e9", 0, 1, "CS-A", "t1", "r1", "c1"));
         List<Models.Conflict> conflicts = ConflictDetector.detect(workspace);
         check("adjacent periods never clash", conflicts.size() == 3, describe(conflicts));
 
@@ -175,7 +175,7 @@ public final class Tests {
     }
 
     private static Models.Entry entry(String id, int day, int period, String section,
-                                      String teacherId, String ignored, String roomId, String courseId) {
+                                      String teacherId, String roomId, String courseId) {
         Models.Entry entry = new Models.Entry();
         entry.id = id;
         entry.day = day;
